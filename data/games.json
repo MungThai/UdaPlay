@@ -1,0 +1,92 @@
+[
+  {
+    "title": "FIFA 21",
+    "developer": "EA Vancouver",
+    "publisher": "EA Sports",
+    "release_date": "2020-10-09",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC", "Nintendo Switch"],
+    "genre": "Sports",
+    "description": "FIFA 21 is a football simulation video game. It features improved gameplay mechanics, new skill moves, and updated team rosters. The game includes popular modes like Ultimate Team, Career Mode, and Volta Football."
+  },
+  {
+    "title": "God of War Ragnarok",
+    "developer": "Santa Monica Studio",
+    "publisher": "Sony Interactive Entertainment",
+    "release_date": "2022-11-09",
+    "platforms": ["PlayStation 4", "PlayStation 5"],
+    "genre": "Action-Adventure",
+    "description": "God of War Ragnarok is an action-adventure game that continues the story of Kratos and Atreus. Set in Norse mythology, players explore the Nine Realms as they face the coming of Ragnarok. Features intense combat, puzzles, and an emotional narrative."
+  },
+  {
+    "title": "Pokemon Red",
+    "developer": "Game Freak",
+    "publisher": "Nintendo",
+    "release_date": "1996-02-27",
+    "platforms": ["Game Boy"],
+    "genre": "RPG",
+    "description": "Pokemon Red is a role-playing video game that started the Pokemon franchise. Players capture and train creatures called Pokemon to battle other trainers. The game features 151 original Pokemon and introduced the iconic starter Pokemon Charmander, Bulbasaur, and Squirtle."
+  },
+  {
+    "title": "Elden Ring",
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco Entertainment",
+    "release_date": "2022-02-25",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC"],
+    "genre": "Action RPG",
+    "description": "Elden Ring is an open-world action RPG created by FromSoftware in collaboration with George R.R. Martin. Set in the Lands Between, players explore a vast world filled with dungeons, bosses, and secrets. Known for its challenging combat and deep lore."
+  },
+  {
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "release_date": "2017-03-03",
+    "platforms": ["Nintendo Switch", "Wii U"],
+    "genre": "Action-Adventure",
+    "description": "Breath of the Wild is an open-world action-adventure game. Players control Link as he awakens from a 100-year slumber to defeat Calamity Ganon. Features innovative gameplay with climbing, cooking, and physics-based puzzles."
+  },
+  {
+    "title": "Grand Theft Auto V",
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "release_date": "2013-09-17",
+    "platforms": ["PlayStation 3", "PlayStation 4", "PlayStation 5", "Xbox 360", "Xbox One", "Xbox Series X/S", "PC"],
+    "genre": "Action-Adventure",
+    "description": "GTA V is an open-world action-adventure game set in the fictional state of San Andreas. Players follow three protagonists - Michael, Trevor, and Franklin - through interconnected stories of crime and heists. Features a massive online multiplayer mode called GTA Online."
+  },
+  {
+    "title": "Minecraft",
+    "developer": "Mojang Studios",
+    "publisher": "Xbox Game Studios",
+    "release_date": "2011-11-18",
+    "platforms": ["PC", "PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "Nintendo Switch", "Mobile"],
+    "genre": "Sandbox",
+    "description": "Minecraft is a sandbox game where players build and explore procedurally generated worlds made of blocks. Features survival mode, creative mode, and multiplayer. One of the best-selling video games of all time with over 300 million copies sold."
+  },
+  {
+    "title": "The Witcher 3: Wild Hunt",
+    "developer": "CD Projekt Red",
+    "publisher": "CD Projekt",
+    "release_date": "2015-05-19",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC", "Nintendo Switch"],
+    "genre": "Action RPG",
+    "description": "The Witcher 3 is an open-world action RPG based on the book series by Andrzej Sapkowski. Players control Geralt of Rivia, a monster hunter searching for his adopted daughter. Known for its rich storytelling, complex characters, and detailed world."
+  },
+  {
+    "title": "Red Dead Redemption 2",
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "release_date": "2018-10-26",
+    "platforms": ["PlayStation 4", "Xbox One", "PC"],
+    "genre": "Action-Adventure",
+    "description": "Red Dead Redemption 2 is an open-world western action-adventure game. Set in 1899, players follow Arthur Morgan and the Van der Linde gang as they flee across America. Features detailed world simulation, hunting, and an emotional story about loyalty and redemption."
+  },
+  {
+    "title": "Cyberpunk 2077",
+    "developer": "CD Projekt Red",
+    "publisher": "CD Projekt",
+    "release_date": "2020-12-10",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC"],
+    "genre": "Action RPG",
+    "description": "Cyberpunk 2077 is an open-world action RPG set in Night City, a megalopolis obsessed with power and body modification. Players control V, a mercenary seeking a one-of-a-kind implant. Features branching storylines, character customization, and futuristic combat."
+  }
+  ]

@@ -30,7 +30,6 @@ Build an intelligent agent that combines local knowledge with web search capabil
 Create a `.env` file with the following API keys:
 ```
   OPENAI_API_KEY="YOUR_KEY"
-  CHROMA_OPENAI_API_KEY="YOUR_KEY"
   TAVILY_API_KEY="YOUR_KEY"
 ```
 
@@ -46,13 +45,15 @@ Create a `.env` file with the following API keys:
 ```
 
 udaplay/
-├── games/           # JSON files with game data
+├── data/
+│   └── games.json    # JSON files with game data
 ├── lib/             # Custom library implementations
-│   ├── llm.py       # LLM abstractions
-│   ├── messages.py  # Message handling
+│   ├── game_agents.py  # AI agent that answers video game questions using RAG + web search fallback.
+|   ├── game_tools.py   
+│   ├── messages.py     # Message handling
 |   ├── ...
 │   └── tooling.py   # Tool implementations
-├── Udaplay_01_solution_project.ipynb  # Part 1 RAG
+├── Udaplay_01_solution_project.ipynb  # Part 1 RAG pipeline
 └── Udaplay_02_solution_project.ipynb  # Part 2 Agent implementation
 |__ .env              # API keys
 
@@ -73,8 +74,3 @@ After completing both parts, test your agent with questions like:
 - "What platform was Pokémon Read launched on?",
 - "What is Rockstar Games working on right now?"
 
-## Advanced Features
-
-After completing the basic implementation, you can enhance your agent with:
-- Long-term memory capabilities
-- Additional tools and capabilities
