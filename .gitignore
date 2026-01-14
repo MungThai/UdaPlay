@@ -13,7 +13,6 @@ __pycache__/
 build/
 dist/
 downloads/
-lib/
 lib64/
 parts/
 sdist/
